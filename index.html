@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El caso del Diamante Aurora</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/chota">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="inicio">
+
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="container nav-interior">
+      <div class="nav-left">
+        <a class="brand" href="#inicio">ARCHIVO N.º 17</a>
+      </div>
+
+      <div class="nav-right tabs">
+        <a href="#caso">El caso</a>
+        <a href="#juegos">Jugar</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#creditos">Créditos</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container expediente">
+
+    <header class="portada">
+      <div class="row">
+        <div class="col-12 col-7-md">
+          <p class="rotulo">Museo del Puerto · Expediente policial</p>
+          <h1>El caso del Diamante Aurora</h1>
+
+          <p class="bajada">
+            Una joya desapareció del museo. La detective Ríos tiene que seguir
+            las pistas antes de que se cierre el archivo.
+          </p>
+
+          <p>
+            Revisá las escenas, escuchá a los sospechosos y decidí cómo
+            avanzar en la investigación.
+          </p>
+
+          <a class="button primary" href="#juegos">Entrar al caso</a>
+        </div>
+
+        <div class="col-12 col-5-md">
+          <figure class="foto foto-portada">
+            <img
+              src="tpfinal1/data/escena0.png"
+              alt="Escena del Museo del Puerto en pixel art">
+            <figcaption>Primera escena · Museo del Puerto</figcaption>
+          </figure>
+
+          <aside class="sello">
+            ARCHIVO<br>
+            <strong>N.º 17</strong>
+          </aside>
+        </div>
+      </div>
+    </header>
+
+    <section id="caso" class="seccion">
+      <p class="numero">01 · El expediente</p>
+      <h2>Una vitrina intacta</h2>
+
+      <div class="row">
+        <div class="col-12 col-7-md">
+          <article class="nota">
+            <h3>¿Qué pasó con el diamante?</h3>
+
+            <p>
+              El Diamante Aurora desapareció del museo. La detective Ríos
+              revisa las salas y habla con quienes estuvieron cerca del archivo.
+            </p>
+
+            <p>
+              Lino, el guardia, recuerda un ascensor a medianoche. Vera, la
+              restauradora, conoce el origen del polvo plateado. El director
+              Salvatierra niega que exista una llave duplicada.
+            </p>
+
+            <aside class="apunte">
+              El recorrido cambia según las decisiones y las pruebas que
+              encuentre la detective.
+            </aside>
+          </article>
+        </div>
+
+        <div class="col-12 col-5-md">
+          <figure class="foto">
+            <img
+              src="tpfinal1/data/escena3.png"
+              alt="Despacho del museo dibujado en pixel art">
+            <figcaption>El despacho también guarda parte de la historia.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <details>
+        <summary>Leer la lista de pruebas</summary>
+        <ul class="lista-pruebas">
+          <li>Recibo de café</li>
+          <li>Registro de la llave duplicada</li>
+          <li>Ficha del subsuelo</li>
+          <li>Polvo plateado</li>
+          <li>Informe del laboratorio</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="juegos" class="seccion">
+      <p class="numero">02 · Las aplicaciones</p>
+      <h2>Elegí cómo investigar</h2>
+
+      <p>
+        La aventura gráfica y el minijuego forman parte de este caso.
+        Entrá a cada uno desde los botones.
+      </p>
+
+      <div class="row">
+        <div class="col-12 col-6-md">
+          <article class="card ficha-juego">
+            <p class="rotulo">Aventura gráfica</p>
+            <h3>Seguí las decisiones</h3>
+            <p>
+              Explorá las escenas, revisá las pistas y escuchá los testimonios
+              de quienes estaban en el museo.
+            </p>
+
+            <a class="button primary" href="tpfinal1/index.html">
+              Jugar la aventura
+            </a>
+          </article>
+        </div>
+
+        <div class="col-12 col-6-md">
+          <article class="card ficha-juego">
+            <p class="rotulo">Minijuego</p>
+            <h3>Reuní las pruebas</h3>
+            <p>
+              Mové la bandeja con el mouse, juntá las pruebas útiles y evitá
+              las pistas falsas y los obstáculos.
+            </p>
+
+            <a class="button primary" href="tpfinal2/index.html">
+              Jugar recolección
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proceso" class="seccion">
+      <p class="numero">03 · Detrás del juego</p>
+      <h2>Cómo se armó</h2>
+
+      <ol class="pasos">
+        <li>
+          <strong>La historia:</strong> se organizaron el robo, los
+          sospechosos, las pruebas y los distintos recorridos.
+        </li>
+        <li>
+          <strong>Las escenas:</strong> se usaron imágenes pixel art para
+          representar los espacios y personajes.
+        </li>
+        <li>
+          <strong>La programación:</strong> las clases y los objetos organizan
+          los personajes, las pistas y sus acciones.
+        </li>
+        <li>
+          <strong>La interacción:</strong> la aventura avanza con elecciones
+          y el minijuego se controla con el mouse.
+        </li>
+      </ol>
+
+      <details>
+        <summary>Una nota sobre el código</summary>
+        <p>
+          En los juegos se usan clases con constructores, propiedades y
+          métodos. Los arreglos guardan varios objetos, los ciclos los
+          recorren y las colisiones detectan cuándo se encuentran.
+        </p>
+      </details>
+    </section>
+
+    <section id="creditos" class="seccion">
+      <p class="numero">04 · Créditos</p>
+      <h2>Quién armó este expediente</h2>
+
+      <article class="card creditos">
+        <figure class="retrato">
+          <img
+            src="tpfinal1/data/detective0.png"
+            alt="Detective Ríos en pixel art">
+          <figcaption>Detective Ríos</figcaption>
+        </figure>
+
+        <div>
+          <h3>Florencia Gomez Orieta</h3>
+          <p>Autora y programación.</p>
+          <p><em>El caso del Diamante Aurora</em></p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="pie">
+      <p>Museo del Puerto · Archivo N.º 17</p>
+      <a href="#inicio">Volver al comienzo ↑</a>
+    </footer>
+
+  </main>
+</body>
+</html>
