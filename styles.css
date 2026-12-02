@@ -176,14 +176,13 @@ summary {
   padding: 4px 0;
 }
 
-.ficha-juego {
-  height: 100%;
-  padding: 20px;
-  color: #e8e5dc;
-  background: #111a23;
-  border: 1px solid #455363;
-  border-top: 3px solid #e7bd50;
-  box-shadow: none;
+.ficha-juego code {
+  color: #ffd84a;
+  background-color: #294864;
+  border: 1px solid #496681;
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-family: "Courier Prime", "Courier New", monospace;
 }
 
 .ficha-juego h3 {
