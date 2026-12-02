@@ -29,7 +29,7 @@
 
     <header class="portada">
       <div class="row">
-        <div class="col-12 col-7-md">
+        <div class="col-7 col-7-md">
           <p class="rotulo">Museo del Puerto · Expediente policial</p>
           <h1>El caso del Diamante Aurora</h1>
 
@@ -46,7 +46,7 @@
           <a class="button primary" href="#juegos">Entrar al caso</a>
         </div>
 
-        <div class="col-12 col-5-md">
+        <div class="col-5 col-5-md">
           <figure class="foto foto-portada">
             <img
               src="tpfinal1/data/escena0.png"
@@ -67,7 +67,7 @@
       <h2>Una vitrina intacta</h2>
 
       <div class="row">
-        <div class="col-12 col-7-md">
+        <div class="col-7 col-7-md">
           <article class="nota">
             <h3>¿Qué pasó con el diamante?</h3>
 
@@ -89,7 +89,7 @@
           </article>
         </div>
 
-        <div class="col-12 col-5-md">
+        <div class="col-5 col-5-md">
           <figure class="foto">
             <img
               src="tpfinal1/data/escena3.png"
@@ -121,7 +121,7 @@
       </p>
 
       <div class="row">
-        <div class="col-12 col-6-md">
+        <div class="col-6 col-6-md">
           <article class="card ficha-juego">
             <p class="rotulo">Aventura gráfica</p>
             <h3>Seguí las decisiones</h3>
@@ -137,7 +137,7 @@
           </article>
         </div>
 
-        <div class="col-12 col-6-md">
+        <div class="col-6 col-6-md">
           <article class="card ficha-juego">
             <p class="rotulo">Minijuego</p>
             <h3>Reuní las pruebas</h3>
@@ -160,7 +160,7 @@
       <h2>Cómo se hicieron los juegos</h2>
 
       <div class="row">
-        <div class="col-12 col-6-md">
+        <div class="col-6 col-6-md">
           <article class="card ficha-juego">
             <h3>La aventura gráfica</h3>
 
@@ -171,20 +171,20 @@
             </p>
 
             <p>
-              El juego organiza la historia en pantallas. Arreglos guardan
-              los textos, los personajes, las opciones y el número de la
-              pantalla a la que lleva cada elección.
+              La historia se organiza en pantallas. Los arreglos guardan
+              los textos, los personajes, las opciones y el número de pantalla
+              al que lleva cada elección.
             </p>
 
             <p>
               <code>draw()</code> dibuja el menú o la pantalla actual.
-              <code>mousePressed()</code> revisa dónde se hizo clic para
-              avanzar por una opción. Las teclas L, P y S controlan la música.
+              <code>mousePressed()</code> revisa dónde se hizo clic para avanzar.
+              Las teclas L, P y S controlan la música.
             </p>
           </article>
         </div>
 
-        <div class="col-12 col-6-md">
+        <div class="col-6 col-6-md">
           <article class="card ficha-juego">
             <h3>La recolección de pruebas</h3>
 
@@ -197,14 +197,13 @@
 
             <p>
               <code>Juego</code> guarda arreglos con las pistas, las pistas
-              falsas y los obstáculos. En cada vuelta del juego, los recorre
-              para moverlos, dibujarlos y revisar si chocan con la bandeja.
+              falsas y los obstáculos. Recorre esos arreglos para mover y
+              dibujar los objetos, y revisar si chocan con la bandeja.
             </p>
 
             <p>
-              El juego lleva el tiempo, las vidas y las cinco pruebas distintas.
-              Se gana al reunirlas todas; se pierde al quedarse sin tiempo o
-              vidas.
+              El juego cuenta el tiempo, las vidas y las cinco pruebas distintas.
+              Se gana al reunirlas todas; se pierde al quedarse sin tiempo o vidas.
             </p>
           </article>
         </div>
@@ -213,20 +212,32 @@
 
     <section id="creditos" class="seccion">
       <p class="numero">04 · Créditos</p>
-      <h2>Quién armó este expediente</h2>
+      <h2>Un poco sobre mí</h2>
 
       <article class="card creditos">
-        <figure class="retrato">
-          <img
-            src="tpfinal1/data/detective0.png"
-            alt="Detective Ríos en pixel art">
-          <figcaption>Detective Ríos</figcaption>
-        </figure>
+        <div class="row">
+          <div class="col-3 col-3-md">
+            <figure class="retrato">
+              <img
+                src="tpfinal1/data/detective0.png"
+                alt="Detective Ríos en pixel art">
+              <figcaption>Detective Ríos</figcaption>
+            </figure>
+          </div>
 
-        <div>
-          <h3>Florencia Gomez Orieta</h3>
-          <p>Autora y programación.</p>
-          <p><em>El caso del Diamante Aurora</em></p>
+          <div class="col-9 col-9-md">
+            <h3>Florencia Gomez Orieta</h3>
+            <p>Programadora exhausta, pero perseverante.</p>
+
+            <ul class="datos-curiosos">
+              <li>Me encanta hacer páginas web.</li>
+              <li>Mi detalle favorito del juego son las cejas de Vera.</li>
+            </ul>
+
+            <aside class="apunte">
+              Programar juegos se parece a cuando estoy en mis peores dias del mes c:
+            </aside>
+          </div>
         </div>
       </article>
     </section>
