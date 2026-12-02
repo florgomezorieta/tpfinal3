@@ -5,40 +5,42 @@
 
 body {
   margin: 0;
-  color: #292c27;
-  background: #343a34;
+  color: #e8e5dc;
+  background: #101720;
   font-family: "Courier Prime", "Courier New", monospace;
   line-height: 1.6;
 }
 
 .expediente {
   padding: 30px;
-  background: #eee7d7;
+  color: #e8e5dc;
+  background: #17212c;
 }
 
 .nav {
   padding: 10px;
-  color: #eee7d7;
-  background: #252c28;
-  border-bottom: 3px solid #963e2d;
+  color: #e8e5dc;
+  background: #0b1118;
+  border-bottom: 3px solid #d5ad45;
 }
 
 .nav .brand,
 .nav .tabs a {
-  color: #eee7d7;
+  color: #e8e5dc;
 }
 
 .nav .tabs a:hover {
-  color: #e4b6a1;
+  color: #f1cf72;
 }
 
 .portada {
   padding: 35px 0;
+  border-bottom: 1px dashed #455363;
 }
 
 .rotulo,
 .numero {
-  color: #963e2d;
+  color: #e7bd50;
   font-size: 14px;
   font-weight: bold;
   text-transform: uppercase;
@@ -47,7 +49,7 @@ body {
 h1,
 h2,
 h3 {
-  color: #292c27;
+  color: #f0ede5;
   line-height: 1.2;
 }
 
@@ -57,7 +59,12 @@ h1 {
 }
 
 h2 {
+  color: #f1cf72;
   font-size: 34px;
+}
+
+h3 {
+  color: #e8c65c;
 }
 
 .bajada {
@@ -66,7 +73,11 @@ h2 {
 }
 
 a {
-  color: #963e2d;
+  color: #f1cf72;
+}
+
+a:hover {
+  color: #fff0bd;
 }
 
 .button {
@@ -75,22 +86,22 @@ a {
 }
 
 .button.primary {
-  color: white;
-  background: #963e2d;
-  border-color: #963e2d;
+  color: #171a1c;
+  background: #e7bd50;
+  border-color: #e7bd50;
 }
 
 .button.primary:hover {
-  color: white;
-  background: #722f23;
-  border-color: #722f23;
+  color: #171a1c;
+  background: #f1cf72;
+  border-color: #f1cf72;
 }
 
 .foto {
   margin: 10px 0 25px;
   padding: 8px;
-  background: #fffaf0;
-  border: 1px solid #c9bea7;
+  background: #0e1720;
+  border: 1px solid #455363;
 }
 
 .foto img,
@@ -104,7 +115,7 @@ a {
 .foto figcaption,
 .retrato figcaption {
   padding-top: 5px;
-  color: #57584e;
+  color: #b8c1ca;
   font-size: 13px;
 }
 
@@ -112,8 +123,8 @@ a {
   width: 120px;
   margin: 10px 0 20px auto;
   padding: 8px;
-  color: #963e2d;
-  border: 2px solid #963e2d;
+  color: #e7bd50;
+  border: 2px solid #e7bd50;
   text-align: center;
 }
 
@@ -123,7 +134,7 @@ a {
 
 .seccion {
   padding: 30px 0;
-  border-top: 1px dashed #c9bea7;
+  border-top: 1px dashed #455363;
 }
 
 .numero {
@@ -132,25 +143,27 @@ a {
 
 .nota {
   padding: 5px 20px 15px;
-  border-left: 3px solid #963e2d;
+  border-left: 3px solid #e7bd50;
 }
 
 .apunte {
   margin-top: 15px;
   padding: 12px;
-  background: #f5dfd6;
-  border-left: 2px solid #963e2d;
+  color: #e8e5dc;
+  background: #202d39;
+  border-left: 2px solid #e7bd50;
 }
 
 details {
   margin: 15px 0;
   padding: 12px;
-  background: #fffaf0;
-  border: 1px solid #c9bea7;
+  color: #e8e5dc;
+  background: #111a23;
+  border: 1px solid #455363;
 }
 
 summary {
-  color: #963e2d;
+  color: #f1cf72;
   cursor: pointer;
   font-weight: bold;
 }
@@ -166,9 +179,10 @@ summary {
 .ficha-juego {
   height: 100%;
   padding: 20px;
-  background: #fffaf0;
-  border: 1px solid #c9bea7;
-  border-top: 3px solid #963e2d;
+  color: #e8e5dc;
+  background: #111a23;
+  border: 1px solid #455363;
+  border-top: 3px solid #e7bd50;
   box-shadow: none;
 }
 
@@ -185,14 +199,15 @@ summary {
 }
 
 .pasos li::marker {
-  color: #963e2d;
+  color: #e7bd50;
 }
 
 .creditos {
   max-width: 600px;
   padding: 15px;
-  background: #fffaf0;
-  border: 1px solid #c9bea7;
+  color: #e8e5dc;
+  background: #111a23;
+  border: 1px solid #455363;
   box-shadow: none;
 }
 
@@ -207,15 +222,14 @@ summary {
 
 .pie {
   padding: 20px 0 5px;
-  color: #57584e;
-  border-top: 1px solid #c9bea7;
+  color: #b8c1ca;
+  border-top: 1px solid #455363;
 }
 
 .pie a {
-  color: #963e2d;
+  color: #f1cf72;
 }
 
-/* Ajustes para celulares */
 @media (max-width: 600px) {
   .expediente {
     padding: 15px;
@@ -242,16 +256,5 @@ summary {
   .foto img {
     max-height: 250px;
     object-fit: cover;
-  }
-}
-
-/* Ajustes para tablets */
-@media (min-width: 601px) and (max-width: 899px) {
-  .expediente {
-    padding: 22px;
-  }
-
-  h1 {
-    font-size: 44px;
   }
 }
