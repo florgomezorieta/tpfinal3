@@ -5,26 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>El caso del Diamante Aurora</title>
 
+  <!-- Framework Chota para la grilla y los componentes -->
   <link rel="stylesheet" href="https://unpkg.com/chota">
+
+  <!-- Estilos propios de la web -->
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body id="inicio">
 
   <nav class="nav">
-  <div class="nav-left">
-    <a class="brand" href="#inicio">ARCHIVO N.º 17</a>
-  </div>
-
-  <div class="nav-right">
-    <div class="tabs">
-      <a href="#caso">El caso</a>
-      <a href="#juegos">Jugar</a>
-      <a href="#proceso">Proceso</a>
-      <a href="#creditos">Créditos</a>
+    <div class="nav-left">
+      <a class="brand" href="#inicio">ARCHIVO N.º 17</a>
     </div>
-  </div>
-</nav>
+
+    <div class="nav-right">
+      <div class="tabs">
+        <a href="#caso">El caso</a>
+        <a href="#juegos">Jugar</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#creditos">Créditos</a>
+      </div>
+    </div>
+  </nav>
 
   <main class="container expediente">
 
@@ -118,7 +121,7 @@
 
       <p>
         La aventura gráfica y el minijuego forman parte de este caso.
-        Entrá a cada uno desde los botones.
+        Entrá a cada uno desde estos botones.
       </p>
 
       <div class="row">
@@ -126,6 +129,7 @@
           <article class="card ficha-juego">
             <p class="rotulo">Aventura gráfica</p>
             <h3>Seguí las decisiones</h3>
+
             <p>
               Explorá las escenas, revisá las pistas y escuchá los testimonios
               de quienes estaban en el museo.
@@ -141,6 +145,7 @@
           <article class="card ficha-juego">
             <p class="rotulo">Minijuego</p>
             <h3>Reuní las pruebas</h3>
+
             <p>
               Mové la bandeja con el mouse, juntá las pruebas útiles y evitá
               las pistas falsas y los obstáculos.
@@ -156,35 +161,58 @@
 
     <section id="proceso" class="seccion">
       <p class="numero">03 · Detrás del juego</p>
-      <h2>Cómo se armó</h2>
+      <h2>Cómo se hicieron los juegos</h2>
 
-      <ol class="pasos">
-        <li>
-          <strong>La historia:</strong> se organizaron el robo, los
-          sospechosos, las pruebas y los distintos recorridos.
-        </li>
-        <li>
-          <strong>Las escenas:</strong> se usaron imágenes pixel art para
-          representar los espacios y personajes.
-        </li>
-        <li>
-          <strong>La programación:</strong> las clases y los objetos organizan
-          los personajes, las pistas y sus acciones.
-        </li>
-        <li>
-          <strong>La interacción:</strong> la aventura avanza con elecciones
-          y el minijuego se controla con el mouse.
-        </li>
-      </ol>
+      <div class="row">
+        <div class="col-12 col-6-md">
+          <article class="card ficha-juego">
+            <h3>La aventura gráfica</h3>
 
-      <details>
-        <summary>Una nota sobre el código</summary>
-        <p>
-          En los juegos se usan clases con constructores, propiedades y
-          métodos. Los arreglos guardan varios objetos, los ciclos los
-          recorren y las colisiones detectan cuándo se encuentran.
-        </p>
-      </details>
+            <p>
+              En <code>preload()</code> se cargan los fondos, los sprites de
+              la detective, las imágenes de los personajes y la música.
+              Después, <code>setup()</code> crea un lienzo de 800 × 450 píxeles.
+            </p>
+
+            <p>
+              El juego organiza la historia en pantallas. Arreglos guardan
+              los textos, los personajes, las opciones y el número de la
+              pantalla a la que lleva cada elección.
+            </p>
+
+            <p>
+              <code>draw()</code> dibuja el menú o la pantalla actual.
+              <code>mousePressed()</code> revisa dónde se hizo clic para
+              avanzar por una opción. Las teclas L, P y S controlan la música.
+            </p>
+          </article>
+        </div>
+
+        <div class="col-12 col-6-md">
+          <article class="card ficha-juego">
+            <h3>La recolección de pruebas</h3>
+
+            <p>
+              El minijuego crea un lienzo de 800 × 400 píxeles. Las clases
+              <code>DetectiveCanasta</code>, <code>Pista</code>,
+              <code>PistaFalsa</code>, <code>Obstaculo</code> y
+              <code>Juego</code> organizan sus elementos.
+            </p>
+
+            <p>
+              <code>Juego</code> guarda arreglos con las pistas, las pistas
+              falsas y los obstáculos. En cada vuelta del juego, los recorre
+              para moverlos, dibujarlos y revisar si chocan con la bandeja.
+            </p>
+
+            <p>
+              El juego lleva el tiempo, las vidas y las cinco pruebas distintas.
+              Se gana al reunirlas todas; se pierde al quedarse sin tiempo o
+              vidas.
+            </p>
+          </article>
+        </div>
+      </div>
     </section>
 
     <section id="creditos" class="seccion">
